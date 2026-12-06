@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsse-envelope-check"
+version = "0.1.0"
+description = "Offline validator, canonical PAE tool, and pure-Python ECDSA P-256 multi-sig verifier for DSSE v1.0.2 envelopes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["dsse", "in-toto", "sigstore", "ecdsa", "p256", "supply-chain-security", "attestation"]
+
+[project.scripts]
+dsse-envelope-check = "dsse_envelope_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/dsse-envelope-check"
+Repository = "https://github.com/bde-labs/dsse-envelope-check"
+Issues = "https://github.com/bde-labs/dsse-envelope-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["dsse_envelope_check*"]

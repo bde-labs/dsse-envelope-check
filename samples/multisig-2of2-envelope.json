@@ -1,0 +1,16 @@
+{
+  "payload": "eyJhcnRpZmFjdCI6InJlbGVhc2UtMSIsIm5vdGUiOiJjaGVjaz4-Pm9rPz8_In0=",
+  "payloadType": "application/vnd.example.release+json",
+  "extensionNote": "ignored-by-dsse-v102",
+  "signatures": [
+    {
+      "keyid": "",
+      "sig": "T7O1LKQTG0pWXCMYieIrV/0VDQp9d8Rh69FLp8R6gp3q5rh+9XX+JTeebWs+9N9P9zeEFuqF+z8yNwhLvCLfSQ==",
+      "extraHint": 1
+    },
+    {
+      "keyid": "beta-key-02",
+      "sig": "MEYCIQDKoCo44W9JQdkeUVRntUDXbigJOoEDM5bIcciqIolLQwIhAPDSjLnA1iHjfj2Z-5J9sz_rc7cMmkx6-ZeTPRhJVcJ3"
+    }
+  ]
+}
