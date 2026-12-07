@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B -m dsse_envelope_check.cli samples/official-vector-envelope.json --keys samples/official-vector-keys.json
+python3 -B -m dsse_envelope_check.cli samples/multisig-2of2-envelope.json --keys samples/multisig-keys.json --threshold 2
+status=0
+python3 -B -m dsse_envelope_check.cli samples/failing-dup-signer-envelope.json --keys samples/multisig-keys.json --threshold 2 || status=$?
+if [ "$status" -ne 1 ]; then
+    exit 1
+fi
